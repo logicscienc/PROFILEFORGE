@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+
+ 
+  font-feature-settings: 'pnum' on, 'lnum' on;
+}
+
+body {
+  background: #0a0a0a; 
+   font-family: 'Syne', sans-serif;
+}
+
+.stroke-text {
+  -webkit-text-stroke: 1px white;
+}
