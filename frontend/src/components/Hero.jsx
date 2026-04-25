@@ -1,4 +1,4 @@
-import React, { useEffect, useRef } from "react";
+ import React, { useEffect, useRef } from "react";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import image from "../assets/image.avif";
@@ -100,4 +100,4 @@ export default function Hero() {
 </div>
     </section>
   );
-}
+} 

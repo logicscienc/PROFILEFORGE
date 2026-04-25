@@ -99,7 +99,7 @@ useEffect(() => {
 
 
   return (
-    <div ref={wrapperRef} className="relative flex items-center justify-center">
+    <div ref={wrapperRef} className="relative flex items-center justify-center ">
   
   {/* Glow background */}
   <div className="absolute w-[500px] h-[500px]  blur-3xl rounded-full top-20 right-20"></div>
